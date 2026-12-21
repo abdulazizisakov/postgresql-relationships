@@ -9,6 +9,16 @@
             "name": "create tables",
             "database": "ns_shop_db",
             "username": "djumanov"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "tetaesd",
+            "database": "test_db_1",
+            "username": "djumanov"
         }
     ]
 }
