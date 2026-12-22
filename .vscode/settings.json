@@ -19,6 +19,16 @@
             "name": "tetaesd",
             "database": "test_db_1",
             "username": "djumanov"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5434,
+            "driver": "PostgreSQL",
+            "name": "task01",
+            "database": "ns_task",
+            "username": "postgres"
         }
     ]
 }
